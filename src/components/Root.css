@@ -1,0 +1,8 @@
+.root-main{
+  display: flex;
+  gap: 50px;
+}
+.nav a.active{
+
+ color:chartreuse;
+}
